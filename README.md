@@ -1,4 +1,4 @@
-# Gary, it's 3 p.m., I've been empty since nine, and Priya's mug got three refills - refill me before I tell the kettle you're a decaf man now.
+# Gary, it's 3 p.m., I've been empty since nine, and Priya's mug already got three refills - refill me before I tell the kettle you're a decaf man now.
 
 [![make.fun · u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6](https://make.fun/badge/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6.svg)](https://make.fun/bounty/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6)
 [![rank](https://make.fun/badge/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6/Galabaderihu/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6/rank.svg)](https://make.fun/bounty/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6)
@@ -13,7 +13,7 @@
 
 ## 作品
 
-> Gary, it's 3 p.m., I've been empty since nine, and Priya's mug got three refills - refill me before I tell the kettle you're a decaf man now.
+> Gary, it's 3 p.m., I've been empty since nine, and Priya's mug already got three refills - refill me before I tell the kettle you're a decaf man now.
 
 空杯子下午三点发短信，不只是求续杯：它从九点空到现在，Priya 的杯子已经续了三回。筹码是名声——不续杯，就告诉水壶 Gary 现在是喝低因的人了。
 

@@ -7,10 +7,12 @@ with the kettle. Refill, or be known as a decaf man.
 
 import os
 
+# v2 after running v1 (141/160): "already" sharpens the unfairness
+# (three refills done while this mug waited since nine).
 LINE = (
     "Gary, it's 3 p.m., I've been empty since nine, and Priya's "
-    "mug got three refills - refill me before I tell the kettle "
-    "you're a decaf man now."
+    "mug already got three refills - refill me before I tell the "
+    "kettle you're a decaf man now."
 )
 
 
